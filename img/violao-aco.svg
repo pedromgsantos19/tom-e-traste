@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" role="img" aria-label="Ilustração de guitarra violão de aço">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b3028"/><stop offset="1" stop-color="#171717"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8d5638"/><stop offset="1" stop-color="#33241e"/></linearGradient>
+ <linearGradient id="neck" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#d0aa78"/><stop offset=".5" stop-color="#563b2a"/><stop offset="1" stop-color="#9a7049"/></linearGradient>
+</defs>
+<rect width="600" height="620" fill="url(#bg)"/>
+<circle cx="300" cy="300" r="230" fill="#d9a66d" opacity=".10"/>
+<ellipse cx="300" cy="555" rx="155" ry="21" fill="#000" opacity=".3"/>
+<g transform="rotate(-13 300 310)">
+ <path d="M276 67 L324 67 L331 330 L269 330 Z" fill="url(#neck)" stroke="#392c25" stroke-width="5"/>
+ <path d="M279 70 L267 27 Q300 2 333 27 L321 70 Z" fill="#563b2a" stroke="#392c25" stroke-width="5"/>
+ <path d="M283 47 L318 47" stroke="#392c25" stroke-width="3"/>
+ <g fill="#d7d0c2" stroke="#53463b" stroke-width="2">
+  <circle cx="267" cy="34" r="7"/><circle cx="267" cy="54" r="7"/><circle cx="333" cy="34" r="7"/><circle cx="333" cy="54" r="7"/>
+ </g>
+ <g stroke="#493a30" stroke-width="3" opacity=".8">
+  <path d="M280 100 H320 M279 132 H321 M278 164 H322 M277 196 H323 M276 228 H324 M275 260 H325 M274 292 H326"/>
+ </g>
+ <path d="M300 268 C245 222 174 252 166 322 C160 370 195 395 224 412 C192 438 194 491 237 510 C260 521 282 505 300 484 C318 505 340 521 363 510 C406 491 408 438 376 412 C405 395 440 370 434 322 C426 252 355 222 300 268 Z" fill="url(#wood)" stroke="#241b17" stroke-width="9"/>
+ <circle cx="300" cy="384" r="43" fill="#211d1a"/><circle cx="300" cy="384" r="34" fill="none" stroke="#d6b58a" stroke-width="5"/>
+ <path d="M250 465 Q300 480 350 465 L342 480 Q300 491 258 480 Z" fill="#34271f"/>
+ <g stroke="#eee6d6" stroke-width="2" opacity=".9">
+  <path d="M289 62 L289 465"/><path d="M294 62 L294 465"/><path d="M299 62 L299 465"/><path d="M304 62 L304 465"/><path d="M309 62 L309 465"/><path d="M314 62 L314 465"/>
+ </g>
+ <g fill="#d8c7a7" stroke="#4a3b2d" stroke-width="2">
+  <circle cx="355" cy="387" r="9"/><circle cx="376" cy="405" r="9"/><circle cx="355" cy="423" r="9"/>
+ </g>
+ <path d="M300 277 C285 285 276 299 274 317" stroke="#d9a66d" stroke-width="5" fill="none" opacity=".85"/>
+</g>
+<text x="34" y="570" fill="#fff" opacity=".7" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">TOM &amp; TRASTE</text>
+</svg>

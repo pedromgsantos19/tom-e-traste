@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tom &amp; Traste - loja fictícia de instrumentos musicais.">
+  <title>Início | Tom &amp; Traste</title>
+  <link rel="stylesheet" href="bootstrap-5.3.6/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Tom &amp; Traste</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link " href="produtos.html">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link " href="sobre.html">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link " href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main>
+  <section>
+    <div id="carrosselLoja" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carrosselLoja" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carrosselLoja" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carrosselLoja" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/banner-eletricas.svg" class="d-block carousel-img" alt="Guitarras elétricas">
+          <div class="carousel-caption">
+            <h1>Guitarras</h1>
+            <p>Modelos elétricos para diferentes estilos.</p>
+            <a href="produtos.html#guitarras" class="btn btn-dark btn-sm">Ver guitarras</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/banner-acusticos.svg" class="d-block carousel-img" alt="Violões acústicos">
+          <div class="carousel-caption">
+            <h2>Violões</h2>
+            <p>Opções para estudar e tocar suas músicas.</p>
+            <a href="produtos.html#violoes" class="btn btn-dark btn-sm">Ver violões</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/banner-baixo.svg" class="d-block carousel-img" alt="Baixos elétricos">
+          <div class="carousel-caption">
+            <h2>Baixos</h2>
+            <p>Instrumentos de quatro cordas.</p>
+            <a href="produtos.html#baixos" class="btn btn-dark btn-sm">Ver baixos</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carrosselLoja" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carrosselLoja" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Próximo</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="container secao">
+    <div class="titulo-secao">
+      <h2>Alguns produtos</h2>
+      <p>Veja alguns dos instrumentos disponíveis no catálogo fictício da loja.</p>
+    </div>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card card-produto">
+          <img src="img/guitarra-strato.svg" class="card-img-top" alt="Guitarra elétrica">
+          <div class="card-body">
+            <h5 class="card-title">Guitarra ST-40</h5>
+            <p class="card-text">Guitarra de estilo clássico, com três captadores.</p>
+            <a href="produtos.html#guitarras" class="btn btn-dark">Ver produto</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card card-produto">
+          <img src="img/violao-acustico.svg" class="card-img-top" alt="Violão acústico">
+          <div class="card-body">
+            <h5 class="card-title">Violão Folk</h5>
+            <p class="card-text">Violão acústico com acabamento natural.</p>
+            <a href="produtos.html#violoes" class="btn btn-dark">Ver produto</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card card-produto">
+          <img src="img/baixo-eletrico.svg" class="card-img-top" alt="Baixo elétrico">
+          <div class="card-body">
+            <h5 class="card-title">Bass 4</h5>
+            <p class="card-text">Baixo elétrico de quatro cordas.</p>
+            <a href="produtos.html#baixos" class="btn btn-dark">Ver produto</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-4">
+      <a href="produtos.html" class="btn btn-dark">Ver todos os produtos</a>
+    </div>
+  </section>
+
+</main>
+<footer class="py-4">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-md-4">
+        <h5>Tom &amp; Traste</h5>
+        <p class="mb-0">Loja fictícia de instrumentos musicais.</p>
+      </div>
+      <div class="col-md-4">
+        <h5>Trabalho escolar</h5>
+        <p class="mb-1">Aluno: Pedro Santos</p>
+        <p class="mb-0">Orientadora: Debora Paulo</p>
+      </div>
+      <div class="col-md-4">
+        <h5>Instituição</h5>
+        <p class="mb-1">Etec Antônio Furlan — Barueri/SP</p>
+        <p class="mb-0">Técnico em Informática para Internet</p>
+      </div>
+    </div>
+    <hr class="border-secondary">
+    <p class="mb-0 small">Projeto fictício desenvolvido para fins educacionais — 2026.</p>
+  </div>
+</footer>
+<script src="bootstrap-5.3.6/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

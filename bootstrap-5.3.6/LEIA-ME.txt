@@ -1,0 +1,7 @@
+Bootstrap 5.3.6
+Arquivos de distribuição local:
+- css/bootstrap.min.css
+- js/bootstrap.bundle.min.js
+
+Projeto Bootstrap: https://getbootstrap.com/
+Licença: MIT. Consulte https://github.com/twbs/bootstrap/blob/main/LICENSE
