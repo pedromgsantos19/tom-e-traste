@@ -34,27 +34,9 @@ O Bootstrap está na pasta `bootstrap-5.3.6`. O projeto não utiliza CDN para ca
  └── img/
 ```
 
-## Como abrir
-
-1. Extraia o arquivo ZIP.
-2. Abra a pasta `tom-e-traste`.
-3. Abra `index.html` no navegador.
-
 ## Identificação
 
 - Aluno: Pedro Santos
 - Orientadora: Debora Paulo
 - Curso: Ensino Médio Integrado ao Técnico em Informática para Internet
 - Instituição: Etec Antônio Furlan — Barueri/SP
-
-## Publicar no GitHub Pages
-
-1. Crie um repositório público no GitHub.
-2. Envie todos os arquivos e pastas do projeto para a raiz do repositório.
-3. Abra **Settings > Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**.
-5. Escolha a branch `main` e a pasta `/(root)`, depois salve.
-6. Quando o GitHub Pages publicar o site, abra o endereço informado e teste as páginas.
-7. Envie o link publicado na tarefa do Teams.
-
-Os nomes dos produtos e os preços são fictícios. O site não realiza vendas.
